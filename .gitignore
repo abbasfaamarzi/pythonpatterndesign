@@ -36,5 +36,7 @@ Thumbs.db
 executed_commands.json
 file_reader.json
 swifthub/
+init.bat
+init_output.log
 # setuptools-scm generated file
 src/*/_version.py
