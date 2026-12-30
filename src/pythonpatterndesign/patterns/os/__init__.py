@@ -16,6 +16,8 @@ from .strategy import (
 )
 
 __all__ = [
+    "AbstractCRUD",
+    "CRUDRegistry",
     "CallbackObserver",
     "CommandHistory",
     "CopyCommand",
@@ -24,14 +26,24 @@ __all__ = [
     "FileObserver",
     "FileProxy",
     "FileSubject",
+    "HTMLCrud",
+    "JSONCrud",
     "ListCursor",
     "MoveCommand",
     "OSFacade",
+    "PKLCrud",
     "PathAdapter",
     "PathBuilder",
     "PathStrategy",
     "PosixPathStrategy",
+    "TXTCrud",
     "WindowsPathStrategy",
+    "default_registry",
     "get_default_strategy",
     "iter_files",
 ]
+
+# --- CRUD layer ---------------------------------------------------------
+from .abstract_crud import AbstractCRUD
+from .crud_registry import CRUDRegistry, default_registry
+from .handlers import HTMLCrud, JSONCrud, PKLCrud, TXTCrud
