@@ -1,6 +1,7 @@
 """Creational design patterns."""
 
 from .builder import Builder, ConcreteBuilder, Director, Product
+from .dependency_injection import Container
 from .factory import (
     Button,
     Checkbox,
@@ -31,6 +32,7 @@ __all__ = [
     "ConcreteProductA",
     "ConcreteProductB",
     "ConcretePrototype",
+    "Container",
     "Creator",
     "Director",
     "FactoryProduct",

@@ -22,6 +22,7 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -m pip install -e ".[dev]"
       - run: python -m ruff check src tests
+      - run: python -m mypy src/pythonpatterndesign/patterns
       - run: python -m pytest --cov=pythonpatterndesign --cov-report=term-missing
 
   publish:

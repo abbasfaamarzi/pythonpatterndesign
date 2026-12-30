@@ -15,8 +15,10 @@ from .decorator import (
     ConcreteDecoratorB,
     Decorator,
 )
+from .facade import Facade, SubsystemA, SubsystemB, SubsystemC
 from .flyweight import Flyweight, FlyweightFactory
 from .proxy import Proxy, RealSubject, Subject
+from .repository import InMemoryRepository, Repository
 
 __all__ = [
     "Abstraction",
@@ -29,14 +31,19 @@ __all__ = [
     "ConcreteImplementorA",
     "ConcreteImplementorB",
     "Decorator",
+    "Facade",
     "Flyweight",
     "FlyweightFactory",
     "Implementor",
+    "InMemoryRepository",
     "Leaf",
     "Proxy",
     "RealSubject",
     "RefinedAbstraction",
+    "Repository",
     "Subject",
+    "SubsystemA",
+    "SubsystemB",
+    "SubsystemC",
     "Target",
 ]
-
